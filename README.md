@@ -416,7 +416,3 @@ The duration and timestamp in `data/run_report.json` describe the specific captu
 This is an educational scraper for a controlled practice site. It is intentionally focused on the assignment workflow: discovery, polite fetching, extraction, normalization, validation, failure isolation, and reporting. It is not intended to be a general-purpose crawler or a production distributed scraping system.
 
 The repository contains no paid API, proxy, cloud service, or external database requirement.
-
-## License
-
-No license has been specified for this repository.
